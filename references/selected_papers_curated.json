@@ -1,0 +1,113 @@
+[
+    {
+        "id":  "W4248194214",
+        "title":  "Neuroimaging Studies of Mental Rotation: A Meta-analysis and Review",
+        "authors":  [
+                        "Jeffrey M. Zacks"
+                    ],
+        "year":  2007,
+        "journal":  "Journal of Cognitive Neuroscience",
+        "doi_or_url":  "https://doi.org/10.1162/jocn.2008.20013",
+        "citation_count":  603,
+        "is_high_impact":  true,
+        "open_access":  true,
+        "used_for":  [
+                         "task_workflow",
+                         "timing_parameters"
+                     ],
+        "parameter_bindings":  {
+
+                               },
+        "notes":  ""
+    },
+    {
+        "id":  "W2121747718",
+        "title":  "Reasoning, Models, and Images: Behavioral Measures and Cortical Activity",
+        "authors":  [
+                        "Markus Knauff",
+                        "Thomas Fangmeier",
+                        "Christian C. Ruff",
+                        "P. N. Johnson‐Laird"
+                    ],
+        "year":  2003,
+        "journal":  "Journal of Cognitive Neuroscience",
+        "doi_or_url":  "https://doi.org/10.1162/089892903321662949",
+        "citation_count":  221,
+        "is_high_impact":  true,
+        "open_access":  true,
+        "used_for":  [
+                         "task_workflow",
+                         "timing_parameters"
+                     ],
+        "parameter_bindings":  {
+
+                               },
+        "notes":  ""
+    },
+    {
+        "id":  "W1999320264",
+        "title":  "A New Set of Three-Dimensional Shapes for Investigating Mental Rotation Processes: Validation Data and Stimulus Set",
+        "authors":  [
+                        "Giorgio Ganis",
+                        "Rogier Kievit"
+                    ],
+        "year":  2015,
+        "journal":  "Journal of Open Psychology Data",
+        "doi_or_url":  "https://doi.org/10.5334/jopd.ai",
+        "citation_count":  120,
+        "is_high_impact":  false,
+        "open_access":  true,
+        "used_for":  [
+                         "task_workflow",
+                         "timing_parameters"
+                     ],
+        "parameter_bindings":  {
+
+                               },
+        "notes":  ""
+    },
+    {
+        "id":  "W2749977569",
+        "title":  "Ability and sex differences in spatial thinking: What does the mental rotation test really measure?",
+        "authors":  [
+                        "Mary Hegarty"
+                    ],
+        "year":  2017,
+        "journal":  "Psychonomic Bulletin \u0026 Review",
+        "doi_or_url":  "https://doi.org/10.3758/s13423-017-1347-z",
+        "citation_count":  117,
+        "is_high_impact":  false,
+        "open_access":  true,
+        "used_for":  [
+                         "task_workflow",
+                         "timing_parameters"
+                     ],
+        "parameter_bindings":  {
+
+                               },
+        "notes":  ""
+    },
+    {
+        "id":  "W2011534632",
+        "title":  "Trade-off in object versus spatial visualization abilities: Restriction in the development of visual-processing resources",
+        "authors":  [
+                        "María Kozhevnikov",
+                        "Olesya Blazhenkova",
+                        "Michael Becker"
+                    ],
+        "year":  2010,
+        "journal":  "Psychonomic Bulletin \u0026 Review",
+        "doi_or_url":  "https://doi.org/10.3758/pbr.17.1.29",
+        "citation_count":  125,
+        "is_high_impact":  false,
+        "open_access":  true,
+        "used_for":  [
+                         "task_workflow",
+                         "timing_parameters"
+                     ],
+        "parameter_bindings":  {
+
+                               },
+        "notes":  ""
+    }
+]

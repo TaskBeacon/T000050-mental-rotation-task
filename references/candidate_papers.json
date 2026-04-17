@@ -1,0 +1,2206 @@
+[
+  {
+    "id": "W2123786976",
+    "title": "The emulation theory of representation: Motor control, imagery, and perception",
+    "authors": [
+      "Rick Grush"
+    ],
+    "year": 2004,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x04000093",
+    "citation_count": 1376,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2035125704",
+    "title": "Visible embodiment: Gestures as simulated action",
+    "authors": [
+      "Autumn B. Hostetter",
+      "Martha W. Alibali"
+    ],
+    "year": 2008,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/pbr.15.3.495",
+    "citation_count": 838,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4248194214",
+    "title": "Neuroimaging Studies of Mental Rotation: A Meta-analysis and Review",
+    "authors": [
+      "Jeffrey M. Zacks"
+    ],
+    "year": 2007,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn.2008.20013",
+    "citation_count": 603,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2049143824",
+    "title": "Gender differences in episodic memory",
+    "authors": [
+      "Agneta Herlitz",
+      "Lars\u2010G\u00f6ran Nilsson",
+      "Lars B\u00e4ckman"
+    ],
+    "year": 1997,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03211324",
+    "citation_count": 567,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2032250656",
+    "title": "The embodied nature of spatial perspective taking: Embodied transformation versus sensorimotor interference",
+    "authors": [
+      "Klaus Kessler",
+      "Lindsey Anne Thomson"
+    ],
+    "year": 2009,
+    "journal": "Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.cognition.2009.08.015",
+    "citation_count": 326,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2069622657",
+    "title": "Brain Training Game Boosts Executive Functions, Working Memory and Processing Speed in the Young Adults: A Randomized Controlled Trial",
+    "authors": [
+      "Rui Nouchi",
+      "Yasuyuki Taki",
+      "Hikaru Takeuchi",
+      "Hiroshi Hashizume",
+      "Takayuki Nozawa",
+      "Toshimune Kambara",
+      "Atsushi Sekiguchi",
+      "Carlos Makoto Miyauchi",
+      "Yuka Kotozaki",
+      "Haruka Nouchi",
+      "Ryuta Kawashima"
+    ],
+    "year": 2013,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0055518",
+    "citation_count": 239,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2121747718",
+    "title": "Reasoning, Models, and Images: Behavioral Measures and Cortical Activity",
+    "authors": [
+      "Markus Knauff",
+      "Thomas Fangmeier",
+      "Christian C. Ruff",
+      "P. N. Johnson\u2010Laird"
+    ],
+    "year": 2003,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/089892903321662949",
+    "citation_count": 221,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2012683832",
+    "title": "Broca's Area Supports Enhanced Visuospatial Cognition in Orchestral Musicians",
+    "authors": [
+      "Vanessa Sluming",
+      "J.C. Brooks",
+      "Matthew A. Howard",
+      "John J. Downes",
+      "Neil Roberts"
+    ],
+    "year": 2007,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.0147-07.2007",
+    "citation_count": 217,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4207078244",
+    "title": "Only minimal differences between individuals with congenital aphantasia and those with typical imagery on neuropsychological tasks that involve imagery",
+    "authors": [
+      "Zo\u00eb Pounder",
+      "Jane Jacob",
+      "Samuel Evans",
+      "Catherine Loveday",
+      "Alison F. Eardley",
+      "Juha Silvanto"
+    ],
+    "year": 2022,
+    "journal": "Cortex",
+    "doi_or_url": "https://doi.org/10.1016/j.cortex.2021.12.010",
+    "citation_count": 159,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2053103890",
+    "title": "Individual differences in frequency and saliency of speech-accompanying gestures: The role of cognitive abilities and empathy.",
+    "authors": [
+      "Mingyuan Chu",
+      "Antje S. Meyer",
+      "Lucy Foulkes",
+      "Sotaro Kita"
+    ],
+    "year": 2013,
+    "journal": "Journal of Experimental Psychology General",
+    "doi_or_url": "https://doi.org/10.1037/a0033861",
+    "citation_count": 156,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2998395172",
+    "title": "The Effect of Stereoscopic Augmented Reality Visualization on Learning Anatomy and the Modifying Effect of Visual\u2010Spatial Abilities: A Double\u2010Center Randomized Controlled Trial",
+    "authors": [
+      "Katerina Bogomolova",
+      "Ineke J.M. van der Ham",
+      "Mary Dankbaar",
+      "Walter W. van den Broek",
+      "Steven E. R. Hovius",
+      "Jos A. van der Hage",
+      "Beerend P. Hierck"
+    ],
+    "year": 2019,
+    "journal": "Anatomical Sciences Education",
+    "doi_or_url": "https://doi.org/10.1002/ase.1941",
+    "citation_count": 144,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2011534632",
+    "title": "Trade-off in object versus spatial visualization abilities: Restriction in the development of visual-processing resources",
+    "authors": [
+      "Mar\u00eda Kozhevnikov",
+      "Olesya Blazhenkova",
+      "Michael Becker"
+    ],
+    "year": 2010,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/pbr.17.1.29",
+    "citation_count": 125,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1999320264",
+    "title": "A New Set of Three-Dimensional Shapes for Investigating Mental Rotation Processes: Validation Data and Stimulus Set",
+    "authors": [
+      "Giorgio Ganis",
+      "Rogier Kievit"
+    ],
+    "year": 2015,
+    "journal": "Journal of Open Psychology Data",
+    "doi_or_url": "https://doi.org/10.5334/jopd.ai",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2749977569",
+    "title": "Ability and sex differences in spatial thinking: What does the mental rotation test really measure?",
+    "authors": [
+      "Mary Hegarty"
+    ],
+    "year": 2017,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-017-1347-z",
+    "citation_count": 117,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2133063505",
+    "title": "Toward a more embedded/extended perspective on the cognitive function of gestures",
+    "authors": [
+      "Wim Pouw",
+      "Jacqueline A. de Nooijer",
+      "Tamara van Gog",
+      "Rolf A. Zwaan",
+      "Fred Paas"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2014.00359",
+    "citation_count": 109,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2105586280",
+    "title": "How Are Autism and Schizotypy Related? Evidence from a Non-Clinical Population",
+    "authors": [
+      "Natalie L. Dinsdale",
+      "Peter L. Hurd",
+      "Akio Wakabayashi",
+      "Mick Elliot",
+      "Bernard J. Crespi"
+    ],
+    "year": 2013,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0063316",
+    "citation_count": 105,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2424548301",
+    "title": "The Relationship between Expertise in Sports, Visuospatial, and Basic Cognitive Skills",
+    "authors": [
+      "Holger Heppe",
+      "Axel Kohler",
+      "Marie\u2010Therese Fleddermann",
+      "Karen Zentgraf"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2016.00904",
+    "citation_count": 102,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2006822148",
+    "title": "At the Mercy of Strategies: The Role of Motor Representations in Language Understanding",
+    "authors": [
+      "Barbara Tomasino",
+      "Raffaella I. Rumiati"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00027",
+    "citation_count": 87,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2014755894",
+    "title": "Mental Rotation Performance in Male Soccer Players",
+    "authors": [
+      "Petra Jansen",
+      "Jennifer Lehmann",
+      "Jessica Van Doren"
+    ],
+    "year": 2012,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0048620",
+    "citation_count": 85,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1985728127",
+    "title": "The relationship between self\u2010reports of imagery and spatial ability",
+    "authors": [
+      "Graham M. Dean",
+      "Peter E. Morris"
+    ],
+    "year": 2003,
+    "journal": "British Journal of Psychology",
+    "doi_or_url": "https://doi.org/10.1348/000712603321661912",
+    "citation_count": 82,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2412266612",
+    "title": "Male-typical visuospatial functioning in gynephilic girls with gender dysphoria \u2014 organizational and activational effects of testosterone",
+    "authors": [
+      "Sarah Burke",
+      "Baudewijntje P.C. Kreukels",
+      "Peggy T. Cohen\u2013Kettenis",
+      "Dick J. Veltman",
+      "Daniel Klink",
+      "Julie Bakker"
+    ],
+    "year": 2016,
+    "journal": "Journal of Psychiatry and Neuroscience",
+    "doi_or_url": "https://doi.org/10.1503/jpn.150147",
+    "citation_count": 81,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2101668239",
+    "title": "The Cognitive Mechanisms of the SNARC Effect: An Individual Differences Approach",
+    "authors": [
+      "Arnaud Viarouge",
+      "Edward M. Hubbard",
+      "Bruce D. McCandliss"
+    ],
+    "year": 2014,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0095756",
+    "citation_count": 80,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2598960917",
+    "title": "Teaching students to think spatially through embodied actions: Design principles for learning environments in science, technology, engineering, and mathematics",
+    "authors": [
+      "Dane DeSutter",
+      "Mike Stieff"
+    ],
+    "year": 2017,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-016-0039-y",
+    "citation_count": 77,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1989686929",
+    "title": "The gender difference on the Mental Rotations test is not due to performance factors",
+    "authors": [
+      "Mary Soares Masters"
+    ],
+    "year": 1998,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03201154",
+    "citation_count": 75,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2589119638",
+    "title": "Think3d!: Improving mathematics learning through embodied spatial training",
+    "authors": [
+      "Heather Burte",
+      "Aaron L. Gardony",
+      "Allyson Hutton",
+      "Holly A. Taylor"
+    ],
+    "year": 2017,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-017-0052-9",
+    "citation_count": 71,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2887202857",
+    "title": "Age and Sex Differences in Verbal and Visuospatial Abilities",
+    "authors": [
+      "Efrat Barel",
+      "Orna Tzischinsky"
+    ],
+    "year": 2018,
+    "journal": "Advances in Cognitive Psychology",
+    "doi_or_url": "https://doi.org/10.5709/acp-0238-x",
+    "citation_count": 68,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2072211333",
+    "title": "Gender-Stereotyping and Cognitive Sex Differences in Mixed- and Same-Sex Groups",
+    "authors": [
+      "Marco Hirnstein",
+      "Lisa Coloma Andrews",
+      "Markus Hausmann"
+    ],
+    "year": 2014,
+    "journal": "Archives of Sexual Behavior",
+    "doi_or_url": "https://doi.org/10.1007/s10508-014-0311-5",
+    "citation_count": 67,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2552297783",
+    "title": "Sex Differences in Gray Matter Volume of the Right Anterior Hippocampus Explain Sex Differences in Three-Dimensional Mental Rotation",
+    "authors": [
+      "Wei Wei",
+      "Chuansheng Chen",
+      "Qi Dong",
+      "Xinlin Zhou"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2016.00580",
+    "citation_count": 67,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1998602784",
+    "title": "Body Context and Posture Affect Mental Imagery of Hands",
+    "authors": [
+      "Silvio Ionta",
+      "David Perruchoud",
+      "Bogdan Draganski",
+      "Olaf Blanke"
+    ],
+    "year": 2012,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0034382",
+    "citation_count": 66,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2147146631",
+    "title": "Where is a Nose with Respect to a Foot? The Left Posterior Parietal Cortex Processes Spatial Relationships among Body Parts",
+    "authors": [
+      "Corrado Corradi\u2010Dell\u2019Acqua",
+      "Maike D. Hesse",
+      "Raffaella I. Rumiati",
+      "Gereon R. Fink"
+    ],
+    "year": 2008,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhn046",
+    "citation_count": 64,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2115475461",
+    "title": "Development of magnitude processing in children with developmental dyscalculia: space, time, and number",
+    "authors": [
+      "Kenny Skagerlund",
+      "Ulf Tr\u00e4ff"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2014.00675",
+    "citation_count": 64,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2906667589",
+    "title": "The impact of an intervention program on students\u2019 spatial reasoning: student engagement through mathematics-enhanced learning activities",
+    "authors": [
+      "Tom Lowrie",
+      "Tracy Logan",
+      "Danielle Harris",
+      "Mary Hegarty"
+    ],
+    "year": 2018,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-018-0147-y",
+    "citation_count": 63,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2405909894",
+    "title": "Visuospatial Processing Deficits Linked to Posterior Brain Regions in Premanifest and Early Stage Huntington\u2019s Disease",
+    "authors": [
+      "Izelle Labuschagne",
+      "Amy Mulick",
+      "Rachael I. Scahill",
+      "Eileanoir B. Johnson",
+      "Elin M. Rees",
+      "Alison O\u2019Regan",
+      "Sarah Queller",
+      "Chris Frost",
+      "Blair R. Leavitt",
+      "Alexandra D\u00fcrr",
+      "Raymond A.C. Roos",
+      "Gail Owen"
+    ],
+    "year": 2016,
+    "journal": "Journal of the International Neuropsychological Society",
+    "doi_or_url": "https://doi.org/10.1017/s1355617716000321",
+    "citation_count": 62,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2767954161",
+    "title": "Artists as experts in visual cognition: An update.",
+    "authors": [
+      "Rebecca Chamberlain",
+      "Jennifer E. Drake",
+      "Aaron Kozbelt",
+      "Rachel A. Hickman",
+      "Joseph J. Siev",
+      "Johan Wagemans"
+    ],
+    "year": 2018,
+    "journal": "Psychology of Aesthetics Creativity and the Arts",
+    "doi_or_url": "https://doi.org/10.1037/aca0000156",
+    "citation_count": 62,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1583543851",
+    "title": "An early sex difference in the relation between mental rotation and object preference",
+    "authors": [
+      "Jillian E. Lauer",
+      "Hallie Udelson",
+      "Sung O. Jeon",
+      "Stella F. Lourenco"
+    ],
+    "year": 2015,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2015.00558",
+    "citation_count": 60,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3039505794",
+    "title": "Evidence for a unitary structure of spatial cognition beyond general intelligence",
+    "authors": [
+      "Margherita Malanchini",
+      "Kaili Rimfeld",
+      "Nicholas G. Shakeshaft",
+      "Andrew McMillan",
+      "Kerry Schofield",
+      "Maja Rodic",
+      "Valerio Rossi",
+      "Yulia Kovas",
+      "Philip S. Dale",
+      "Elliot M. Tucker\u2013Drob",
+      "Robert Plomin"
+    ],
+    "year": 2020,
+    "journal": "npj Science of Learning",
+    "doi_or_url": "https://doi.org/10.1038/s41539-020-0067-8",
+    "citation_count": 59,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2079538325",
+    "title": "Orientation invariant pattern recognition by pigeons (Columba livia) and humans (Homo sapiens).",
+    "authors": [
+      "Juan D. Delius",
+      "Valerie D. Hollard"
+    ],
+    "year": 1995,
+    "journal": "Journal of comparative psychology",
+    "doi_or_url": "https://doi.org/10.1037/0735-7036.109.3.278",
+    "citation_count": 58,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2964263873",
+    "title": "Is Iconic Memory Iconic?",
+    "authors": [
+      "Jake Quilty\u2010Dunn"
+    ],
+    "year": 2019,
+    "journal": "Philosophy and Phenomenological Research",
+    "doi_or_url": "https://doi.org/10.1111/phpr.12625",
+    "citation_count": 57,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2037860326",
+    "title": "Embodied mental rotation: a special link between egocentric transformation and the bodily self",
+    "authors": [
+      "Sandra Kaltner",
+      "Bernhard E. Riecke",
+      "Petra Jansen"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2014.00505",
+    "citation_count": 56,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2067528154",
+    "title": "Arts versus science \u2014 Academic background implicitly activates gender stereotypes on cognitive abilities with threat raising men's (but lowering women's) performance",
+    "authors": [
+      "Markus Hausmann"
+    ],
+    "year": 2014,
+    "journal": "Intelligence",
+    "doi_or_url": "https://doi.org/10.1016/j.intell.2014.07.004",
+    "citation_count": 55,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4243708149",
+    "title": "Mental rotation performance in soccer players and gymnasts in an object-based mental rotation task",
+    "authors": [
+      "Petra Jansen",
+      "Jennifer Lehmann"
+    ],
+    "year": 2013,
+    "journal": "Advances in Cognitive Psychology",
+    "doi_or_url": "https://doi.org/10.5709/acp-0135-8",
+    "citation_count": 54,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2023061964",
+    "title": "Giving a helping hand: effects of joint attention on mental rotation of body parts",
+    "authors": [
+      "Anne B\u00f6ckler",
+      "G\u00fcnther Knoblich",
+      "Natalie Sebanz"
+    ],
+    "year": 2011,
+    "journal": "Experimental Brain Research",
+    "doi_or_url": "https://doi.org/10.1007/s00221-011-2625-z",
+    "citation_count": 53,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3133535772",
+    "title": "Decision\u2010making competence and cognitive abilities: Which abilities matter?",
+    "authors": [
+      "Kenny Skagerlund",
+      "Mattias Forsblad",
+      "Gustav Tingh\u00f6g",
+      "Daniel V\u00e4stfj\u00e4ll"
+    ],
+    "year": 2021,
+    "journal": "Journal of Behavioral Decision Making",
+    "doi_or_url": "https://doi.org/10.1002/bdm.2242",
+    "citation_count": 52,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2069903037",
+    "title": "The Amusic Brain: Lost in Music, but Not in Space",
+    "authors": [
+      "Barbara Tillmann",
+      "Pierre Jolic\u0153ur",
+      "Masami Ishihara",
+      "Nathalie Gosselin",
+      "Olivier Bertrand",
+      "Yves Rossetti",
+      "Isabelle Peretz"
+    ],
+    "year": 2010,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0010173",
+    "citation_count": 50,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2030769798",
+    "title": "External and body-centered frames of reference in spatial memory: Evidence from touch",
+    "authors": [
+      "Susanna Millar",
+      "Zainab Al\u2010Attar"
+    ],
+    "year": 2004,
+    "journal": "Perception & Psychophysics",
+    "doi_or_url": "https://doi.org/10.3758/bf03194860",
+    "citation_count": 50,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2100293355",
+    "title": "An emerging paradigm: a strength-based approach to exploring mental imagery",
+    "authors": [
+      "Tadhg MacIntyre",
+      "Aidan Moran",
+      "Christian Collet",
+      "Aymeric Guillot"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2013.00104",
+    "citation_count": 50,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2120875536",
+    "title": "Exploring Empathic Space: Correlates of Perspective Transformation Ability and Biases in Spatial Attention",
+    "authors": [
+      "Katharine N. Thakkar",
+      "Peter Brugger",
+      "Sohee Park"
+    ],
+    "year": 2009,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0005864",
+    "citation_count": 50,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125358133",
+    "title": "Different mental rotation strategies reflected in the rotation related negativity",
+    "authors": [
+      "Arjan C. ter Horst",
+      "M.L.A. Jongsma",
+      "Lieneke Janssen",
+      "Rob van Lier",
+      "Bert Steenbergen"
+    ],
+    "year": 2011,
+    "journal": "Psychophysiology",
+    "doi_or_url": "https://doi.org/10.1111/j.1469-8986.2011.01322.x",
+    "citation_count": 49,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2084753069",
+    "title": "Does men\u2019s advantage in mental rotation persist when real three-dimensional objects are either felt or seen?",
+    "authors": [
+      "Mich\u00e8le Robert",
+      "Eliane Chevrier"
+    ],
+    "year": 2003,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03196134",
+    "citation_count": 48,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2147799868",
+    "title": "Autonomy of lower-level perception from global processing in autism: Evidence from brain activation and functional connectivity",
+    "authors": [
+      "Yanni Liu",
+      "Vladimir L. Cherkassky",
+      "Nancy J. Minshew",
+      "Marcel Adam Just"
+    ],
+    "year": 2011,
+    "journal": "Neuropsychologia",
+    "doi_or_url": "https://doi.org/10.1016/j.neuropsychologia.2011.04.005",
+    "citation_count": 47,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3140498284",
+    "title": "Vividness of Visual Imagery and Personality Impact Motor-Imagery Brain Computer Interfaces",
+    "authors": [
+      "Nikki Leeuwis",
+      "Alissa Paas",
+      "Maryam Alimardani"
+    ],
+    "year": 2021,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2021.634748",
+    "citation_count": 45,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2799833390",
+    "title": "Spatial decision dynamics during wayfinding: intersections prompt the decision-making process",
+    "authors": [
+      "Tad T. Bruny\u00e9",
+      "Aaron L. Gardony",
+      "Amanda Holmes",
+      "Holly A. Taylor"
+    ],
+    "year": 2018,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-018-0098-3",
+    "citation_count": 45,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2466400128",
+    "title": "Experimental But Not Sex Differences of a Mental Rotation Training Program on Adolescents",
+    "authors": [
+      "Antonio Rod\u00e1n",
+      "Mar\u0131\u0301a Jos\u00e9 Contreras",
+      "M. Rosa Elos\u00faa",
+      "Patricia Gimeno"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2016.01050",
+    "citation_count": 45,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1972177169",
+    "title": "Anatomically plausible illusory posture affects mental rotation of body parts",
+    "authors": [
+      "Silvio Ionta",
+      "Anna Laura Sforza",
+      "Mariko Funato",
+      "Olaf Blanke"
+    ],
+    "year": 2012,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-012-0120-z",
+    "citation_count": 45,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2055928465",
+    "title": "Men perform comparably to women in a perspective taking task after administration of intranasal oxytocin but not after placebo",
+    "authors": [
+      "Angeliki Theodoridou",
+      "Angela C. Rowe",
+      "Christine M\u00f6hr"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2013.00197",
+    "citation_count": 44,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2104034278",
+    "title": "Genetic contributions to visuospatial cognition in Williams syndrome: insights from two contrasting partial deletion patients",
+    "authors": [
+      "Hannah Broadbent",
+      "Emily K. Farran",
+      "Esther Chin",
+      "Kay Metcalfe",
+      "May Tassabehji",
+      "Peter D. Turnpenny",
+      "Francis H. Sansbury",
+      "Emma L. Meaburn",
+      "Annette Karmiloff\u2010Smith"
+    ],
+    "year": 2014,
+    "journal": "Journal of Neurodevelopmental Disorders",
+    "doi_or_url": "https://doi.org/10.1186/1866-1955-6-18",
+    "citation_count": 44,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2959033230",
+    "title": "Anatomy Dissection Course Improves the Initially Lower Levels of Visual\u2010Spatial Abilities of Medical Undergraduates",
+    "authors": [
+      "Katerina Bogomolova",
+      "Beerend P. Hierck",
+      "Jos A. van der Hage",
+      "Steven E.R. Hovius"
+    ],
+    "year": 2019,
+    "journal": "Anatomical Sciences Education",
+    "doi_or_url": "https://doi.org/10.1002/ase.1913",
+    "citation_count": 44,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2020523912",
+    "title": "Girls in detail, boys in shape: Gender differences when drawing cubes in depth",
+    "authors": [
+      "Christiane Lange\u2010K\u00fcttner",
+      "Mirjam Ebersbach"
+    ],
+    "year": 2012,
+    "journal": "British Journal of Psychology",
+    "doi_or_url": "https://doi.org/10.1111/bjop.12010",
+    "citation_count": 44,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3081626221",
+    "title": "Working memory is not a natural kind and cannot explain central cognition",
+    "authors": [
+      "Javier Gomez\u2010Lavin"
+    ],
+    "year": 2020,
+    "journal": "Review of Philosophy and Psychology",
+    "doi_or_url": "https://doi.org/10.1007/s13164-020-00507-4",
+    "citation_count": 43,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2553536333",
+    "title": "Differential neural encoding of sensorimotor and visual body representations",
+    "authors": [
+      "David Perruchoud",
+      "Lars Michels",
+      "Marco Piccirelli",
+      "Roger Gassert",
+      "Silvio Ionta"
+    ],
+    "year": 2016,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/srep37259",
+    "citation_count": 42,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2169491844",
+    "title": "Sex differences in dynamic spatial ability: The unsolved question of performance factors",
+    "authors": [
+      "Mar\u0131\u0301a Jos\u00e9 Contreras",
+      "V\u00edctor J. Rubio",
+      "Daniel Pe\u00f1a",
+      "Roberto Colom",
+      "Jos\u00e9 Santacreu"
+    ],
+    "year": 2007,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/bf03193450",
+    "citation_count": 42,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2008825549",
+    "title": "The Relation between Geometry and Time in Mental Actions",
+    "authors": [
+      "Charalambos Papaxanthis",
+      "Christos Pa\u00efzis",
+      "Olivier White",
+      "Thierry Pozzo",
+      "Natale Stucchi"
+    ],
+    "year": 2012,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0051191",
+    "citation_count": 41,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4221122550",
+    "title": "Continuous manipulation of mental representations is compromised in cerebellar degeneration",
+    "authors": [
+      "Samuel D. McDougle",
+      "Jonathan S. Tsay",
+      "Benjamin Pitt",
+      "Maedbh King",
+      "William Saban",
+      "Jordan A. Taylor",
+      "Richard B. Ivry"
+    ],
+    "year": 2022,
+    "journal": "Brain",
+    "doi_or_url": "https://doi.org/10.1093/brain/awac072",
+    "citation_count": 41,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4366213554",
+    "title": "Fostering spatial ability development in and for authentic STEM learning",
+    "authors": [
+      "Caiwei Zhu",
+      "Chloe Oi-Ying Leung",
+      "Eleni Lagoudaki",
+      "Mariana Velho",
+      "Natalia Segura-Caballero",
+      "Dietsje Jolles",
+      "Gavin Duffy",
+      "G\u00fcnter Maresch",
+      "Marianna Pagkratidou",
+      "Remke Klapwijk"
+    ],
+    "year": 2023,
+    "journal": "Frontiers in Education",
+    "doi_or_url": "https://doi.org/10.3389/feduc.2023.1138607",
+    "citation_count": 39,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2950317562",
+    "title": "Task\u2010related effective connectivity reveals that the cortical rich club gates cortex\u2010wide communication",
+    "authors": [
+      "Mario Senden",
+      "Niels Reuter",
+      "Martijn P. van den Heuvel",
+      "Rainer Goebel",
+      "Gustavo Deco",
+      "Matthieu Gilson"
+    ],
+    "year": 2017,
+    "journal": "Human Brain Mapping",
+    "doi_or_url": "https://doi.org/10.1002/hbm.23913",
+    "citation_count": 39,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2095741104",
+    "title": "Different strategies do not moderate primary motor cortex involvement in mental rotation: a TMS study",
+    "authors": [
+      "Stefan Bode",
+      "Susan Koeneke",
+      "Lutz J\u00e4ncke"
+    ],
+    "year": 2007,
+    "journal": "Behavioral and Brain Functions",
+    "doi_or_url": "https://doi.org/10.1186/1744-9081-3-38",
+    "citation_count": 39,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2053021876",
+    "title": "Hemispheric Differences within the Fronto-Parietal Network Dynamics Underlying Spatial Imagery",
+    "authors": [
+      "Alexander T. Sack",
+      "Teresa Schuhmann"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2012.00214",
+    "citation_count": 38,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2255958411",
+    "title": "Assessing Visuospatial Abilities in Healthy Aging: A Novel Visuomotor Task",
+    "authors": [
+      "Natalie de Bruin",
+      "Devon C. Bryant",
+      "Jessica MacLean",
+      "Claudia L. R. Gonzalez"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Aging Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnagi.2016.00007",
+    "citation_count": 36,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2002611277",
+    "title": "Meta-T: Tetris\u24c7 as an experimental paradigm for cognitive skills research",
+    "authors": [
+      "John K. Lindstedt",
+      "Wayne D. Gray"
+    ],
+    "year": 2015,
+    "journal": "Behavior Research Methods",
+    "doi_or_url": "https://doi.org/10.3758/s13428-014-0547-y",
+    "citation_count": 36,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3023459416",
+    "title": "Strengthening spatial reasoning: elucidating the attentional and neural mechanisms associated with mental rotation skill development",
+    "authors": [
+      "Katherine Moen",
+      "Melissa R. Beck",
+      "Stephanie Saltzmann",
+      "Tovah Cowan",
+      "Lauryn Burleigh",
+      "Leslie G. Butler",
+      "J. Ramanujam",
+      "Alex S. Cohen",
+      "Steven G. Greening"
+    ],
+    "year": 2020,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-020-00211-y",
+    "citation_count": 36,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2139758582",
+    "title": "Impaired Recognition of Communicative Interactions from Biological Motion in Schizophrenia",
+    "authors": [
+      "\u0141ukasz Okruszek",
+      "Maciej Haman",
+      "Kasper Kalinowski",
+      "Monika Talarowska",
+      "Cristina Becchio",
+      "Val\u00e9ria Manera"
+    ],
+    "year": 2015,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0116793",
+    "citation_count": 36,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2013726411",
+    "title": "Mental Rotation Meets the Motion Aftereffect: The Role of hV5/MT+ in Visual Mental Imagery",
+    "authors": [
+      "Ruth Seurinck",
+      "Floris P. de Lange",
+      "Erik Achten",
+      "Guy Vingerhoets"
+    ],
+    "year": 2010,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn.2010.21525",
+    "citation_count": 36,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2921474782",
+    "title": "The Effect of Body-Related Stimuli on Mental Rotation in Children, Young and Elderly Adults",
+    "authors": [
+      "Tina Iachini",
+      "Gennaro Ruggiero",
+      "Angela Bartolo",
+      "Mariachiara Rapuano",
+      "Francesco Ruotolo"
+    ],
+    "year": 2019,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-018-37729-7",
+    "citation_count": 35,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4248135142",
+    "title": "Associations between cognitive abilities and life satisfaction in the oldest-old. Results from the longitudinal population study Good Aging in Sk&amp;aring;ne",
+    "authors": [
+      "Enkvist",
+      "Ekstr\u00f6m",
+      "S\u00f6lve Elmst\u00e5hl"
+    ],
+    "year": 2013,
+    "journal": "Clinical Interventions in Aging",
+    "doi_or_url": "https://doi.org/10.2147/cia.s45382",
+    "citation_count": 34,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2556434853",
+    "title": "Academic achievement: Intelligence, regulatory, and cognitive predictors",
+    "authors": [
+      "Varavara I. Morosanova",
+      "Tatiana Fomina",
+      "Irina N. Bondar\u0435nko"
+    ],
+    "year": 2015,
+    "journal": "Psychology in Russia State of Art",
+    "doi_or_url": "https://doi.org/10.11621/pir.2015.0311",
+    "citation_count": 34,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2338984315",
+    "title": "On Picturing a Candle: The Prehistory of Imagery Science",
+    "authors": [
+      "Matthew MacKisack",
+      "Susan Aldworth",
+      "Fiona Macpherson",
+      "John Onians",
+      "Crawford Winlove",
+      "Adam Zeman"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2016.00515",
+    "citation_count": 33,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3039925623",
+    "title": "Neural Working Memory Changes During a Spaceflight Analog With Elevated Carbon Dioxide: A Pilot Study",
+    "authors": [
+      "Ana Paula Salazar",
+      "Kathleen E. Hupfeld",
+      "Jessica K. Lee",
+      "Nichole E. Beltran",
+      "I. S. Kofman",
+      "Yiri E. De Dios",
+      "Edwin Mulder",
+      "Jacob J. Bloomberg",
+      "Ajitkumar P. Mulavara",
+      "Rachael D. Seidler"
+    ],
+    "year": 2020,
+    "journal": "Frontiers in Systems Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnsys.2020.00048",
+    "citation_count": 31,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3208384235",
+    "title": "Personalized Motor-Cognitive Exergame Training in Chronic Stroke Patients\u2014A Feasibility Study",
+    "authors": [
+      "Simone Huber",
+      "Jeremia P. O. Held",
+      "Eling D. de Bruin",
+      "Ruud H. Knols"
+    ],
+    "year": 2021,
+    "journal": "Frontiers in Aging Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnagi.2021.730801",
+    "citation_count": 31,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2035182892",
+    "title": "Mental Rotational Ability Is Correlated with Spatial but Not Verbal Working Memory Performance and P300 Amplitude in Males",
+    "authors": [
+      "Gregory J. Christie",
+      "Charles M. Cook",
+      "Brian Ward",
+      "Matthew S. Tata",
+      "Janice Sutherland",
+      "Robert J. Sutherland",
+      "Deborah M. Saucier"
+    ],
+    "year": 2013,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0057390",
+    "citation_count": 31,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1594697779",
+    "title": "Casimir: An Architecture for Mental Spatial Knowledge Processing",
+    "authors": [
+      "Holger Schultheis",
+      "Thomas Barkowsky"
+    ],
+    "year": 2011,
+    "journal": "Topics in Cognitive Science",
+    "doi_or_url": "https://doi.org/10.1111/j.1756-8765.2011.01151.x",
+    "citation_count": 30,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3108581325",
+    "title": "Spatial Mental Transformation Skills Discriminate Fitness to Drive in Young and Old Adults",
+    "authors": [
+      "Luigi Tinella",
+      "Antonella Lopez",
+      "Alessandro O. Caff\u00f2",
+      "Ignazio Grattagliano",
+      "Andrea Bosco"
+    ],
+    "year": 2020,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2020.604762",
+    "citation_count": 30,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2806544525",
+    "title": "Cognition, emotion, and arithmetic in primary school: A cross\u2010cultural investigation",
+    "authors": [
+      "Maja Rodic",
+      "Jiaxin Cui",
+      "Sergey Malykh",
+      "Xinlin Zhou",
+      "Elena I. Gynku",
+      "Elena Bogdanova",
+      "Dina Y. Zueva",
+      "O. Yu. Bogdanova",
+      "Yulia Kovas"
+    ],
+    "year": 2018,
+    "journal": "British Journal of Developmental Psychology",
+    "doi_or_url": "https://doi.org/10.1111/bjdp.12248",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3082047426",
+    "title": "Age-related differences in visual encoding and response strategies contribute to spatial memory deficits",
+    "authors": [
+      "Vladislava Segen",
+      "Marios N. Avraamides",
+      "Timothy J. Slattery",
+      "Jan Wiener"
+    ],
+    "year": 2020,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-020-01089-3",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3008276127",
+    "title": "Perspective taking as virtual navigation? Perceptual simulation of what others see reflects their location in space but not their gaze",
+    "authors": [
+      "Eleanor Ward",
+      "Giorgio Ganis",
+      "Katrina L. McDonough",
+      "Patric Bach"
+    ],
+    "year": 2020,
+    "journal": "Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.cognition.2020.104241",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4281920452",
+    "title": "Spatial transformation in mental rotation tasks in aphantasia",
+    "authors": [
+      "Binglei Zhao",
+      "Sergio Della Sala",
+      "Adam Zeman",
+      "Elena Gherri"
+    ],
+    "year": 2022,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-022-02126-9",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3016877180",
+    "title": "About the interplay between internal and external spatial codes in the mind: implications for serial order",
+    "authors": [
+      "Alessandro Guida",
+      "Elger Abrahamse",
+      "Jean\u2010Philippe van Dijck"
+    ],
+    "year": 2020,
+    "journal": "Annals of the New York Academy of Sciences",
+    "doi_or_url": "https://doi.org/10.1111/nyas.14341",
+    "citation_count": 28,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2800225285",
+    "title": "From What Age Is Mental Rotation Training Effective? Differences in Preschool Age but Not in Sex",
+    "authors": [
+      "Laura M. Fern\u00e1ndez-M\u00e9ndez",
+      "Mar\u0131\u0301a Jos\u00e9 Contreras",
+      "M. Rosa Elos\u00faa"
+    ],
+    "year": 2018,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2018.00753",
+    "citation_count": 28,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2034678605",
+    "title": "Object- and direction-specific interference between manual and mental rotation",
+    "authors": [
+      "Alexander T. Sack",
+      "Michael Lindner",
+      "David E.J. Linden"
+    ],
+    "year": 2007,
+    "journal": "Perception & Psychophysics",
+    "doi_or_url": "https://doi.org/10.3758/bf03192958",
+    "citation_count": 28,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4307905407",
+    "title": "Individually tuned theta HD-tACS improves spatial performance",
+    "authors": [
+      "Da\u2010Wei Zhang",
+      "Alexandros Moraidis",
+      "Torkel Klingberg"
+    ],
+    "year": 2022,
+    "journal": "Brain stimulation",
+    "doi_or_url": "https://doi.org/10.1016/j.brs.2022.10.009",
+    "citation_count": 28,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3028245555",
+    "title": "When it all falls down: the relationship between intuitive physics and spatial cognition",
+    "authors": [
+      "Alex Mitko",
+      "Jason Fischer"
+    ],
+    "year": 2020,
+    "journal": "Cognitive Research Principles and Implications",
+    "doi_or_url": "https://doi.org/10.1186/s41235-020-00224-7",
+    "citation_count": 27,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2121134890",
+    "title": "Mental Rotation: Effects of Gender, Training and Sleep Consolidation",
+    "authors": [
+      "Ursula Debarnot",
+      "Pascale Piolino",
+      "Jean\u2010Claude Baron",
+      "Aymeric Guillot"
+    ],
+    "year": 2013,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0060296",
+    "citation_count": 27,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3192428446",
+    "title": "Cognitive Efficiency and Fitness-to-Drive along the Lifespan: The Mediation Effect of Visuospatial Transformations",
+    "authors": [
+      "Luigi Tinella",
+      "Antonella Lopez",
+      "Alessandro O. Caff\u00f2",
+      "Francesco Nardulli",
+      "Ignazio Grattagliano",
+      "Andrea Bosco"
+    ],
+    "year": 2021,
+    "journal": "Brain Sciences",
+    "doi_or_url": "https://doi.org/10.3390/brainsci11081028",
+    "citation_count": 26,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2892027207",
+    "title": "Visual perspective taking for avatars in a Simon task",
+    "authors": [
+      "Christian B\u00f6ffel",
+      "Jochen M\u00fcsseler"
+    ],
+    "year": 2018,
+    "journal": "Attention Perception & Psychophysics",
+    "doi_or_url": "https://doi.org/10.3758/s13414-018-1573-0",
+    "citation_count": 26,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2224908411",
+    "title": "Keeping It in Three Dimensions: Measuring the Development of Mental Rotation in Children with the Rotated Colour Cube Test (RCCT)",
+    "authors": [
+      "Nikolay L\u00fctke",
+      "Christiane Lange\u2010K\u00fcttner"
+    ],
+    "year": 2015,
+    "journal": "International Journal of Developmental Science",
+    "doi_or_url": "https://doi.org/10.3233/dev-14154",
+    "citation_count": 25,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2049103168",
+    "title": "Tonal hierarchy representations in auditory imagery",
+    "authors": [
+      "Dominique T. Vuvan",
+      "Mark A. Schmuckler"
+    ],
+    "year": 2010,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-010-0032-5",
+    "citation_count": 25,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2032977956",
+    "title": "Motion in the mind's eye: Comparing mental and visual rotation",
+    "authors": [
+      "Amy L. Shelton",
+      "Holly A. Pippitt"
+    ],
+    "year": 2006,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.6.4.323",
+    "citation_count": 25,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2065835644",
+    "title": "Mental Rotation of Faces in Healthy Aging and Alzheimer's Disease",
+    "authors": [
+      "Cassandra A. Adduri",
+      "Jonathan J. Marotta"
+    ],
+    "year": 2009,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0006120",
+    "citation_count": 25,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2520170214",
+    "title": "Framing the figure: Mental rotation revisited in light of cognitive strategies",
+    "authors": [
+      "Alper Bilge",
+      "Holly A. Taylor"
+    ],
+    "year": 2016,
+    "journal": "Memory & Cognition",
+    "doi_or_url": "https://doi.org/10.3758/s13421-016-0648-1",
+    "citation_count": 25,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3095360711",
+    "title": "Male sexual orientation, gender nonconformity, and neural activity during mental rotations: an fMRI study",
+    "authors": [
+      "Monika Folkierska-\u017bukowska",
+      "Qazi Rahman",
+      "Artur Marchewka",
+      "Marek Wypych",
+      "Dawid Dro\u017adziel",
+      "Andrzej Soko\u0142owski",
+      "Wojciech \u0141. Dragan"
+    ],
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-020-74886-0",
+    "citation_count": 24,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2961475783",
+    "title": "Quantifying two-dimensional and three-dimensional stereoscopic learning in anatomy using electroencephalography",
+    "authors": [
+      "Sarah Anderson",
+      "Heather A. Jamniczky",
+      "Olave E. Krigolson",
+      "Sylvain Coderre",
+      "Kent G. Hecker"
+    ],
+    "year": 2019,
+    "journal": "npj Science of Learning",
+    "doi_or_url": "https://doi.org/10.1038/s41539-019-0050-4",
+    "citation_count": 24,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]
