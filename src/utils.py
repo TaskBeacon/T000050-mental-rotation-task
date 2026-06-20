@@ -14,6 +14,14 @@ DIFFERENT_KEY = "n"
 TRIAL_TYPES = ("same", "different")
 
 
+def parse_condition(condition: Any) -> str:
+    if isinstance(condition, dict):
+        return str(condition.get("condition", condition.get("condition_label", "practice_01")))
+    if isinstance(condition, tuple) and condition:
+        return str(condition[0])
+    return str(condition)
+
+
 def _trial_rng(seed: int, block_idx: int, salt: int = 0) -> random.Random:
     mixed = (int(seed) * 1_000_003) + ((int(block_idx) + 1) * 1_009) + (int(salt) * 97)
     return random.Random(mixed % (2**32))
