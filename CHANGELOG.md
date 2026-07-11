@@ -1,19 +1,25 @@
 # CHANGELOG
 
-All notable development changes for `T000049-matrix-reasoning` are documented here.
+All notable development changes for `T000050-mental-rotation-task` are documented here.
 
-## [v0.1.0-dev] - 2026-04-16
+## [v0.1.0-dev] - 2026-07-11
 
 ### Added
-- Matrix Reasoning task flow with fixation, blank screen, 3x3 matrix presentation, clock warning, practice feedback, and ITI phases.
-- Deterministic 15-item short-form bank with 3 practice items and 12 scored items.
-- Task-specific sampler simulation support for build, QA, and smoke testing.
+
+- Added canonical Mental Rotation task documentation and reference mappings for the repaired T000050 implementation.
 
 ### Changed
-- Replaced the visual-world scaffold with a nonverbal matrix reasoning proxy built from runtime-generated geometric patterns and four-card answer selection.
-- Reworked the runtime around sequential condition ordering so practice items always appear first.
-- Updated the task metadata, triggers, README, reference notes, and queue-facing descriptors for Matrix Reasoning.
+
+- Replaced stale copied runtime, config, README, changelog, asset notes, and reference mappings with the intended Mental Rotation task.
+- Reconnected `main.py` to the deterministic Mental Rotation session plan and trial bank from `src/utils.py`.
+- Rewrote `src/run_trial.py` around the canonical Mental Rotation flow: blank screen, image response window, and practice-only feedback.
+- Aligned QA, scripted simulation, and sampler simulation configs with same/different `B`/`N` response semantics and short validation profiles.
+- Updated the sampler responder to model practice status and angular disparity rather than matrix item difficulty.
 
 ### Fixed
-- Removed sentence-audio and object-card assumptions from the inherited scaffold.
-- Aligned the practice feedback path, response timing, and simulation profile with the matrix reasoning workflow.
+
+- Fixed the T000050/H000050 drift where metadata and assets described Mental Rotation but runtime files still carried the previous task scaffold.
+
+### Notes
+
+- The generated task-flow figure already reflected the Mental Rotation design and remains embedded in `README.md`.

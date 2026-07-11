@@ -1,12 +1,10 @@
 from contextlib import nullcontext
-from functools import partial
 from pathlib import Path
 
 import pandas as pd
 from psychopy import core
 
 from psyflow import (
-    BlockUnit,
     StimBank,
     StimUnit,
     SubInfo,
@@ -22,6 +20,7 @@ from psyflow import (
 )
 
 from src import run_trial
+from src.utils import build_session_plan, build_trial_bank, summarize_trials
 
 MODES = ("human", "qa", "sim")
 DEFAULT_CONFIG_BY_MODE = {
@@ -50,6 +49,8 @@ def run(options: TaskRunOptions):
     """Run task in human/qa/sim mode with one auditable runtime flow."""
     task_root = Path(__file__).resolve().parent
     cfg = load_config(str(options.config_path))
+    if "stimulus_image" in cfg.get("stim_config", {}):
+        cfg["stim_config"]["stimulus_image"]["image"] = str(task_root / "assets" / "stimuli" / "1_0.jpg")
 
     output_dir: Path | None = None
     runtime_scope = nullcontext()
@@ -72,6 +73,7 @@ def run(options: TaskRunOptions):
             subject_data = subform.collect()
 
         settings = TaskSettings.from_dict(cfg["task_config"])
+        settings.timing = dict(cfg.get("timing", {}) or {})
         if options.mode in ("qa", "sim") and output_dir is not None:
             settings.save_path = str(output_dir)
         settings.add_subinfo(subject_data)
@@ -103,81 +105,68 @@ def run(options: TaskRunOptions):
         instruction.wait_and_continue()
 
         all_data = []
-        condition_weights = settings.resolve_condition_weights()
+        trial_bank = build_trial_bank(task_root, settings)
+        settings.trial_bank = trial_bank
+        session_plan = build_session_plan(settings)
+        scored_blocks = [block for block in session_plan if block["block_kind"] == "scored"]
 
-        for block_i in range(settings.total_blocks):
-            if options.mode not in ("qa", "sim"):
+        for block in session_plan:
+            block_kind = str(block["block_kind"])
+            block_id = str(block["block_id"])
+            block_idx = int(block["block_idx"])
+
+            if block_kind == "scored" and options.mode not in ("qa", "sim"):
                 count_down(win, 3, color="black")
 
-            block_seed = int(getattr(settings, "overall_seed", 2026)) + (block_i * 1009)
-            block = (
-                BlockUnit(
-                    block_id=f"block_{block_i}",
-                    block_idx=block_i,
+            if block_kind == "scored":
+                trigger_runtime.send(settings.triggers.get("block_onset"))
+
+            block_trials = []
+            for label in list(block["trials"]):
+                trial_spec = trial_bank[str(label)]
+                trial_data = run_trial(
+                    win=win,
+                    kb=kb,
                     settings=settings,
-                    window=win,
-                    keyboard=kb,
+                    condition=trial_spec,
+                    stim_bank=stim_bank,
+                    trigger_runtime=trigger_runtime,
+                    block_id=block_id,
+                    block_idx=block_idx,
                 )
-                .generate_conditions(
-                    n_trials=int(settings.trials_per_block),
-                    condition_labels=list(getattr(settings, "conditions", [])),
-                    weights=condition_weights,
-                    order="sequential",
-                    seed=block_seed,
-                )
-                .on_start(lambda b: trigger_runtime.send(settings.triggers.get("block_onset")))
-                .on_end(lambda b: trigger_runtime.send(settings.triggers.get("block_end")))
-                .run_trial(
-                    partial(
-                        run_trial,
-                        stim_bank=stim_bank,
-                        trigger_runtime=trigger_runtime,
-                        block_id=f"block_{block_i}",
-                        block_idx=block_i,
-                    )
-                )
-                .to_dict(all_data)
-            )
+                block_trials.append(trial_data)
+                all_data.append(trial_data)
 
-            block_trials = block.get_all_data()
-            correct_trials = [trial for trial in block_trials if bool(trial.get("response_correct", False))]
-            accuracy = (len(correct_trials) / len(block_trials)) if block_trials else 0.0
-            rts = [
-                float(trial["response_rt"])
-                for trial in correct_trials
-                if isinstance(trial.get("response_rt"), (int, float))
-            ]
-            mean_rt = (sum(rts) / len(rts)) if rts else 0.0
-            timeout_count = sum(1 for trial in block_trials if bool(trial.get("timed_out", False)))
+            if block_kind == "practice":
+                StimUnit("practice_break", win, kb, runtime=trigger_runtime).add_stim(
+                    stim_bank.get("practice_break")
+                ).wait_and_continue()
+                continue
 
+            trigger_runtime.send(settings.triggers.get("block_end"))
+            block_summary = summarize_trials(block_trials)
+            scored_index = scored_blocks.index(block) + 1
+            trigger_runtime.send(settings.triggers.get("block_break_onset"))
             StimUnit("block", win, kb, runtime=trigger_runtime).add_stim(
                 stim_bank.get_and_format(
                     "block_break",
-                    block_num=block_i + 1,
-                    total_blocks=settings.total_blocks,
-                    block_accuracy=accuracy,
-                    mean_rt_ms=mean_rt * 1000.0,
-                    timeout_count=timeout_count,
+                    block_num=scored_index,
+                    total_blocks=len(scored_blocks),
+                    accuracy=float(block_summary["accuracy"]),
+                    mean_correct_rt_ms=float(block_summary["mean_correct_rt_ms"]),
+                    timeout_count=int(block_summary["timeout_count"]),
                 )
             ).wait_and_continue()
 
-        total_correct = sum(1 for trial in all_data if bool(trial.get("response_correct", False)))
-        total_timeouts = sum(1 for trial in all_data if bool(trial.get("timed_out", False)))
-        all_rts = [
-            float(trial["response_rt"])
-            for trial in all_data
-            if bool(trial.get("response_correct", False)) and isinstance(trial.get("response_rt"), (int, float))
-        ]
-        total_accuracy = (total_correct / len(all_data)) if all_data else 0.0
-        mean_rt_ms = (sum(all_rts) / len(all_rts) * 1000.0) if all_rts else 0.0
+        total_summary = summarize_trials(all_data)
 
         StimUnit("goodbye", win, kb, runtime=trigger_runtime).add_stim(
             stim_bank.get_and_format(
                 "good_bye",
-                total_trials=len(all_data),
-                total_accuracy=total_accuracy,
-                mean_rt_ms=mean_rt_ms,
-                total_timeouts=total_timeouts,
+                n_trials=int(total_summary["n_trials"]),
+                accuracy=float(total_summary["accuracy"]),
+                mean_correct_rt_ms=float(total_summary["mean_correct_rt_ms"]),
+                timeout_count=int(total_summary["timeout_count"]),
             )
         ).wait_and_continue(terminate=True)
 

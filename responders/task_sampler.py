@@ -9,7 +9,7 @@ from psyflow.sim.contracts import Action, Feedback, Observation, SessionInfo
 
 @dataclass
 class TaskSamplerResponder:
-    """Task-specific simulation responder for Matrix Reasoning."""
+    """Task-specific simulation responder for Mental Rotation."""
 
     key: str | None = None
     hit_rate: float = 0.82
@@ -65,10 +65,10 @@ class TaskSamplerResponder:
         if not task_factors and isinstance(getattr(obs, "extras", None), dict):
             task_factors = dict(obs.extras.get("task_factors", {}) or {})
 
-        category = str(task_factors.get("category", "scored"))
-        practice = bool(task_factors.get("practice", category == "practice"))
-        complexity_map = {"practice": 0, "easy": 1, "medium": 2, "hard": 3}
-        complexity = int(task_factors.get("complexity", complexity_map.get(category, 1 if not practice else 0)))
+        block_kind = str(task_factors.get("block_kind", "scored"))
+        practice = bool(task_factors.get("practice", block_kind == "practice"))
+        angle_deg = int(task_factors.get("angle_deg", 0) or 0)
+        complexity = int(task_factors.get("complexity", max(0, angle_deg // 50)))
         complexity = max(0, complexity)
 
         effective_hit_rate = self.hit_rate + (self.practice_bonus if practice else 0.0) - (self.complexity_penalty * complexity)
@@ -77,7 +77,7 @@ class TaskSamplerResponder:
 
         return {
             "task_factors": task_factors,
-            "category": category,
+            "block_kind": block_kind,
             "practice": practice,
             "complexity": complexity,
             "hit_rate": max(0.0, min(1.0, effective_hit_rate)),
@@ -107,7 +107,7 @@ class TaskSamplerResponder:
                     "source": "task_sampler",
                     "outcome": "timeout",
                     "correct_key": correct_key,
-                    "category": profile["category"],
+                    "block_kind": profile["block_kind"],
                 },
             )
 
@@ -123,7 +123,7 @@ class TaskSamplerResponder:
                     "source": "task_sampler",
                     "outcome": "miss",
                     "correct_key": correct_key,
-                    "category": profile["category"],
+                    "block_kind": profile["block_kind"],
                 },
             )
 
@@ -135,6 +135,6 @@ class TaskSamplerResponder:
                 "source": "task_sampler",
                 "outcome": "hit",
                 "correct_key": correct_key,
-                "category": profile["category"],
+                "block_kind": profile["block_kind"],
             },
         )

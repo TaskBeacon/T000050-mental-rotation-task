@@ -4,8 +4,8 @@ title: Mental Rotation Task
 acquisition: behavior
 variant: baseline
 cognitive_domain:
-  - reasoning
-  - intelligence
+  - visuospatial cognition
+  - spatial reasoning
 maturity: draft
 version:
   release_tag: v0.1.0-dev
@@ -17,7 +17,8 @@ evidence:
   - references/parameter_mapping.md
   - references/stimulus_mapping.md
   - references/task_logic_audit.md
-  - references/task_plot_spec.yaml
+  - references/task_plot_brief.md
+  - references/task_plot_review.md
   - task_flow.png
 maintainer: []
 runtime:

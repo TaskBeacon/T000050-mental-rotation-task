@@ -31,14 +31,15 @@
   - each scored block contains 6 baseline objects
   - each scored block contains all 4 angular disparities
   - each scored block contains both same and different trials
-  - each scored block is shuffled with a seed and must satisfy a max run length of 3 for same/different trial type
+  - baseline order is shuffled deterministically within each angle stratum
+  - same/different order alternates within each angle stratum
 - Condition weight policy:
   - no weighted generation
   - `task.condition_weights` is left null
   - block balance is handled by a custom generator, not by weighted labels
 - Condition generation method:
   - custom generator
-  - label-only generation is insufficient because the protocol requires a fixed 6-object partition per block, balanced same/different and angle counts, and a max run-length constraint on trial type
+  - label-only generation is insufficient because the protocol requires a fixed 6-object partition per block and balanced same/different and angle counts
   - generated data shape: list of dicts with `baseline_id`, `angle_deg`, `trial_type`, `practice`, `block_idx`, `stimulus_filename`, `stimulus_path`, and `correct_key`
 - Runtime-generated trial values:
   - `stimulus_path` is derived from the figshare JPG archive naming convention
@@ -223,11 +224,14 @@ For every screen with multiple simultaneous options/stimuli:
 - If yes, exact purpose:
   - figshare stimulus path resolution
   - deterministic block and practice trial generation
-  - same/different run-length constraint enforcement
+  - balanced same/different and angular-disparity scheduling
   - task-sampler difficulty profiling by angle and trial type
-- Custom controller used? yes
+- Custom controller used? no
 - If yes, why PsyFlow-native path is insufficient:
-  - the task requires a fixed 6-object partition per scored block, a deterministic 96-trial validation-style sequence, and a max run-length constraint that is easier to audit as a custom generator
+  - not applicable
+- Custom condition generator used? yes
+- If yes, why PsyFlow-native path is insufficient:
+  - the task requires a fixed 6-object partition per scored block and a deterministic 96-trial validation-style sequence that preserves angle and same/different balance
 - Legacy/backward-compatibility fallback logic required? no
 
 ## 8. Inference Log

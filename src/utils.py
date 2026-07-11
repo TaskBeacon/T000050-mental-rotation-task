@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import random
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -22,9 +21,25 @@ def parse_condition(condition: Any) -> str:
     return str(condition)
 
 
-def _trial_rng(seed: int, block_idx: int, salt: int = 0) -> random.Random:
-    mixed = (int(seed) * 1_000_003) + ((int(block_idx) + 1) * 1_009) + (int(salt) * 97)
-    return random.Random(mixed % (2**32))
+def _shuffle_seed(seed: int, block_idx: int, salt: int = 0) -> int:
+    return (int(seed) * 1_000_003) + (int(block_idx) * 1_009) + (int(salt) * 97)
+
+
+def _seeded_shuffle(items: list[int], seed: int) -> list[int]:
+    value = int(seed) & 0xFFFFFFFF
+
+    def random_unit() -> float:
+        nonlocal value
+        value = (value + 0x6D2B79F5) & 0xFFFFFFFF
+        t = ((value ^ (value >> 15)) * (1 | value)) & 0xFFFFFFFF
+        t = (t ^ ((t + (((t ^ (t >> 7)) * (61 | t)) & 0xFFFFFFFF)) & 0xFFFFFFFF)) & 0xFFFFFFFF
+        return ((t ^ (t >> 14)) & 0xFFFFFFFF) / 4294967296
+
+    result = list(items)
+    for index in range(len(result) - 1, 0, -1):
+        swap_index = int(random_unit() * (index + 1))
+        result[index], result[swap_index] = result[swap_index], result[index]
+    return result
 
 
 def _coerce_int_list(value: Any, default: Iterable[int]) -> list[int]:
@@ -172,9 +187,10 @@ def _build_scored_block_specs(
     specs: list[dict[str, Any]] = []
     trial_index = 1
     for angle_index, angle_deg in enumerate(ANGLE_DEGREES):
-        angle_rng = _trial_rng(overall_seed, block_idx, salt=angle_index + 71)
-        ordered_baselines = list(selected_baselines)
-        angle_rng.shuffle(ordered_baselines)
+        ordered_baselines = _seeded_shuffle(
+            list(selected_baselines),
+            _shuffle_seed(overall_seed, block_idx, salt=angle_index + 71),
+        )
         pair_order = ("same", "different") if angle_index % 2 == 0 else ("different", "same")
         for baseline_index, baseline_id in enumerate(ordered_baselines):
             for trial_type in pair_order:

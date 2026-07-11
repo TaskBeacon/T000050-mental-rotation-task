@@ -4,6 +4,6 @@
 - Conditions: Diagram covers practice trials plus two scored blocks. Scored trials vary angular disparity 0 / 50 / 100 / 150 degrees and same versus different trial type.
 - Timing: Diagram uses 250 ms blank and 7500 ms response window from `references/task_logic_audit.md`.
 - Keys: Diagram shows `B` for same and `N` for different.
-- README embed: `README.md` already contains `![Task Flow](task_flow.png)` under `## 2. Task Flow`.
+- README embed: `README.md` contains `![Task Flow](task_flow.png)` under `## 2. Task Flow`.
 - Logo/header: Raw model output leaves blank header space; final `task_flow.png` is produced by `apply_taskbeacon_watermark.ps1`.
-- Consistency note: `README.md`, `config/config.yaml`, `src/run_trial.py`, and the removed legacy plot spec contain Matrix Reasoning content copied from T000049. The updated task-flow artifact follows `taskbeacon.yaml` and `references/task_logic_audit.md` for the Mental Rotation task.
+- Consistency note: Runtime, README, config, and plot artifacts now follow `taskbeacon.yaml` and `references/task_logic_audit.md` for the Mental Rotation task.

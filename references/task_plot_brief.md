@@ -3,8 +3,8 @@
 - Task: Mental Rotation Task
 - Figure title: Mental Rotation Task
 - Subtitle: Construct: spatial transformation / visuospatial mental rotation
-- Source priority: `taskbeacon.yaml`, `references/task_logic_audit.md`, stimulus assets, then runtime files.
-- Note: `README.md`, `config/config.yaml`, and `src/run_trial.py` currently contain Matrix Reasoning content copied from T000049. The diagram follows the repository metadata and Mental Rotation task logic audit instead of that inconsistent copied content.
+- Source priority: `taskbeacon.yaml`, `references/task_logic_audit.md`, runtime files, and stimulus assets.
+- Note: The Python and web implementations now follow the Mental Rotation task logic audit.
 
 ## Timeline Rows
 
