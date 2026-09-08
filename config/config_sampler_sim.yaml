@@ -195,9 +195,8 @@ sim:
       rt_min_s: 0.35
 
   driver:
-    type: serial_url
-    url: loop://
-    baudrate: 115200
+    type: mock
+    print_codes: true
 
   timing:
     post_delay_ms: 1
