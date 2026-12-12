@@ -9,27 +9,6 @@ from psyflow import StimUnit, next_trial_id, set_trial_context
 from .utils import DIFFERENT_KEY, SAME_KEY
 
 
-def _duration(settings: Any, name: str, fallback: float) -> float:
-    timing = dict(getattr(settings, "timing", {}) or {})
-    value = timing.get(name, getattr(settings, name, fallback))
-    try:
-        duration = float(value)
-    except Exception:
-        return float(fallback)
-    return duration / 1000.0 if duration > 100.0 else duration
-
-
-def _trial_spec(condition: Any, settings: Any) -> dict[str, Any]:
-    if isinstance(condition, dict):
-        return dict(condition)
-
-    label = str(condition)
-    bank = dict(getattr(settings, "trial_bank", {}) or {})
-    if label not in bank:
-        raise KeyError(f"Mental Rotation trial condition {label!r} is not defined in the trial bank.")
-    return dict(bank[label])
-
-
 def _configured_keys(settings: Any) -> tuple[str, str, list[str]]:
     same_key = str(getattr(settings, "same_key", SAME_KEY)).lower()
     different_key = str(getattr(settings, "different_key", DIFFERENT_KEY)).lower()
@@ -53,14 +32,14 @@ def run_trial(
 ):
     """Run one Mental Rotation trial."""
     trial_id = int(next_trial_id())
-    spec = _trial_spec(condition, settings)
+    spec = settings.trial_bank[str(condition)]
     condition_label = str(spec["condition_label"])
     block_id_val = str(block_id if block_id is not None else spec.get("block_id", "block_1"))
     block_idx_val = int(block_idx if block_idx is not None else spec.get("block_idx", 1))
 
-    blank_duration = _duration(settings, "blank_duration", 0.25)
-    response_deadline = _duration(settings, "response_deadline", 7.5)
-    feedback_duration = _duration(settings, "practice_feedback_duration", 0.8)
+    blank_duration = float(settings.blank_duration)
+    response_deadline = float(settings.response_deadline)
+    feedback_duration = float(settings.practice_feedback_duration)
 
     same_key, different_key, response_keys = _configured_keys(settings)
     trial_type = str(spec["trial_type"]).lower()
@@ -74,6 +53,9 @@ def run_trial(
 
     trial_data: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
+        "schedule_seed": int(settings.overall_seed)+block_idx_val,
         "block_id": block_id_val,
         "block_idx": block_idx_val,
         "block_kind": str(spec["block_kind"]),

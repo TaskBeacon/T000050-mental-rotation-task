@@ -4,10 +4,10 @@
 |---|---|
 | Name | Mental Rotation Task |
 | Version | v0.1.0-dev |
-| URL / Repository | `E:\Taskbeacon\T000050-mental-rotation-task` |
+| URL / Repository | https://github.com/TaskBeacon/T000050-mental-rotation-task |
 | Short Description | Same/different mental-rotation judgment with 3D object-pair JPG stimuli |
 | Created By | TaskBeacon build pipeline |
-| Date Updated | 2026-07-11 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | 0.1.12 |
 | PsychoPy Version | 2025.2.4 |
 | Modality | Behavior |
@@ -33,7 +33,7 @@ The canonical human profile presents 12 practice trials followed by two scored b
 | Show Instructions | Present the Mental Rotation instructions and key mapping. |
 | Run Practice | Present practice trials using reserved baseline objects and show correctness feedback. |
 | Run Scored Blocks | Present two balanced scored blocks without trial feedback. |
-| Show Block Summaries | Display block accuracy, mean correct RT, and timeout count after scored blocks. |
+| Show Block Summaries | Show a break after the first scored block. The final summary combines both scored blocks. |
 | Save Outputs | Write CSV data and the settings JSON to the mode output folder. |
 | Finish | Present the final summary, send the end trigger, and quit PsychoPy. |
 
@@ -50,8 +50,8 @@ The canonical human profile presents 12 practice trials followed by two scored b
 
 | Feature | Description |
 |---|---|
-| Condition Scheduling | `src/utils.py` builds a deterministic practice plus scored session plan because label-level scheduling cannot represent the required baseline/angle/trial-type balance. |
-| Determinism | Scored block ordering is derived from `overall_seed`, block index, and angle index. |
+| Condition Scheduling | The item bank crosses each scored baseline with four disparities and two response types. BlockUnit consumes the shuffled labels sequentially. |
+| Determinism | The entire label list of each block is shuffled using `overall_seed + block_idx`. Practice uses index 0, then the scored blocks use 1 and 2. Pass the seed explicitly to BlockUnit because `total_blocks` counts the two scored blocks only. |
 | Trial Context | Every participant-visible phase in `src/run_trial.py` calls `set_trial_context(...)` before display or response capture. |
 | Scoring | Correctness is based on matching the selected response key to the trial type: `B` for same, `N` for different. |
 | Simulation | The scripted responder exercises a fixed key path; the sampler responder varies accuracy, RT, and timeout probability by angular disparity and practice status. |
@@ -106,6 +106,12 @@ The canonical human profile presents 12 practice trials followed by two scored b
 | `response_timeout` | `45` |
 | `practice_feedback_onset` | `50` |
 | `block_break_onset` | `55` |
+
+### f. Data and replay
+
+The default export has 108 rows including 12 practice rows. Each diagnostic profile has 4 practice and 16 scored rows. Filter on `practice` before analysis. The condition suffix identifies an entry in the stimulus bank. Use `trial_id` for presentation order. Keep `subject_id`, `run_mode`, `schedule_seed` and `stimulus_filename` with the data. Earlier versions using the same overall seed can have different orders and stimulus assignments.
+
+Accuracy uses all scored trials, including omissions. Timeouts leave `response_key` and `response_rt` empty. The summary reports mean correct RT in milliseconds, with a dash if no correct RT exists. Trial RT is stored in seconds.
 
 ## 4. Methods (for academic publication)
 

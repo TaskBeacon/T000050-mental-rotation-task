@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import random
+
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -19,27 +21,6 @@ def parse_condition(condition: Any) -> str:
     if isinstance(condition, tuple) and condition:
         return str(condition[0])
     return str(condition)
-
-
-def _shuffle_seed(seed: int, block_idx: int, salt: int = 0) -> int:
-    return (int(seed) * 1_000_003) + (int(block_idx) * 1_009) + (int(salt) * 97)
-
-
-def _seeded_shuffle(items: list[int], seed: int) -> list[int]:
-    value = int(seed) & 0xFFFFFFFF
-
-    def random_unit() -> float:
-        nonlocal value
-        value = (value + 0x6D2B79F5) & 0xFFFFFFFF
-        t = ((value ^ (value >> 15)) * (1 | value)) & 0xFFFFFFFF
-        t = (t ^ ((t + (((t ^ (t >> 7)) * (61 | t)) & 0xFFFFFFFF)) & 0xFFFFFFFF)) & 0xFFFFFFFF
-        return ((t ^ (t >> 14)) & 0xFFFFFFFF) / 4294967296
-
-    result = list(items)
-    for index in range(len(result) - 1, 0, -1):
-        swap_index = int(random_unit() * (index + 1))
-        result[index], result[swap_index] = result[swap_index], result[index]
-    return result
 
 
 def _coerce_int_list(value: Any, default: Iterable[int]) -> list[int]:
@@ -187,10 +168,7 @@ def _build_scored_block_specs(
     specs: list[dict[str, Any]] = []
     trial_index = 1
     for angle_index, angle_deg in enumerate(ANGLE_DEGREES):
-        ordered_baselines = _seeded_shuffle(
-            list(selected_baselines),
-            _shuffle_seed(overall_seed, block_idx, salt=angle_index + 71),
-        )
+        ordered_baselines = selected_baselines
         pair_order = ("same", "different") if angle_index % 2 == 0 else ("different", "same")
         for baseline_index, baseline_id in enumerate(ordered_baselines):
             for trial_type in pair_order:
@@ -266,7 +244,15 @@ def build_session_plan(settings: Any) -> list[dict[str, Any]]:
 
     plan: list[dict[str, Any]] = []
 
-    practice_labels = [f"practice_{idx:02d}" for idx in range(1, 13)]
+    if (not 0 < int(settings.practice_trials) <= 4*len(settings.practice_baseline_ids)
+            or scored_trials_per_block * scored_block_count != settings.total_trials
+            or list(settings.angle_degrees) != list(ANGLE_DEGREES)
+            or settings.same_key == settings.different_key):
+        raise ValueError("Invalid rotation design")
+    # The factor cells in the bank are ordered. Shuffle the presentation labels
+    # independently per block so the second answer of a pair is not predictable.
+    practice_labels = [f"practice_{idx:02d}" for idx in range(1, practice_trials+1)]
+    random.Random(int(settings.overall_seed)).shuffle(practice_labels)
     plan.append(
         {
             "block_kind": "practice",
@@ -280,6 +266,7 @@ def build_session_plan(settings: Any) -> list[dict[str, Any]]:
 
     for block_idx in range(1, scored_block_count + 1):
         block_labels = [f"block{block_idx}_{idx:02d}" for idx in range(1, scored_trials_per_block + 1)]
+        random.Random(int(settings.overall_seed)+block_idx).shuffle(block_labels)
         plan.append(
             {
                 "block_kind": "scored",
@@ -295,6 +282,7 @@ def build_session_plan(settings: Any) -> list[dict[str, Any]]:
 
 
 def summarize_trials(trials: list[dict[str, Any]]) -> dict[str, float | int]:
+    trials = [t for t in trials if not t.get("practice")]
     responded = [t for t in trials if bool(t.get("responded"))]
     correct = [t for t in trials if bool(t.get("response_correct"))]
     same_trials = [t for t in trials if str(t.get("trial_type", "")).lower() == "same"]
@@ -311,7 +299,7 @@ def summarize_trials(trials: list[dict[str, Any]]) -> dict[str, float | int]:
         "n_responded": len(responded),
         "n_correct": len(correct),
         "accuracy": (len(correct) / len(trials)) if trials else 0.0,
-        "mean_correct_rt_ms": (sum(rts) / len(rts) * 1000.0) if rts else 0.0,
+        "mean_correct_rt_ms": (sum(rts) / len(rts) * 1000.0) if rts else None,
         "timeout_count": sum(1 for t in trials if bool(t.get("timed_out"))),
         "same_accuracy": (len(same_correct) / len(same_trials)) if same_trials else 0.0,
         "different_accuracy": (len(different_correct) / len(different_trials)) if different_trials else 0.0,

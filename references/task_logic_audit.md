@@ -31,8 +31,9 @@
   - each scored block contains 6 baseline objects
   - each scored block contains all 4 angular disparities
   - each scored block contains both same and different trials
-  - baseline order is shuffled deterministically within each angle stratum
-  - same/different order alternates within each angle stratum
+  - baseline, angle and trial type are enumerated before shuffling the complete label list of each block
+  - Python Random and the browser-compatible shuffle use 2026 for practice and 2027 and 2028 for scored blocks
+  - this implementation choice removes a deterministic answer cue but does not prohibit chance runs of repeated responses
 - Condition weight policy:
   - no weighted generation
   - `task.condition_weights` is left null
@@ -82,7 +83,7 @@
    - Stimuli shown: block-level accuracy and mean correct RT summary
    - Valid keys: `space`
    - Timeout behavior: wait for `space`
-   - Next state: next block or final summary
+   - Next state: next scored block. The last scored trial proceeds directly to the final summary.
 
 6. State name: final summary
    - Onset trigger: `exp_end`
@@ -147,6 +148,8 @@ Participant-facing text and stimuli are defined as follows:
 - Localization strategy: all participant-facing wording stays in config; the runtime only selects the correct stimulus image and response key from condition metadata
 
 ## 4. Response and Scoring Rules
+
+Practice rows remain in the export and are excluded from reported accuracy, latency and omission counts. The denominator is the scored trial count. Only correct responses with numeric RT enter mean RT. A timeout has no key or RT. The final summary displays a dash for an unavailable mean.
 
 - Response mapping:
   - `b` = same

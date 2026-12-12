@@ -135,11 +135,11 @@ stimuli:
     type: text
     text: |
       Block {block_num}/{total_blocks} complete
-      Accuracy: {accuracy:.1%}
-      Mean correct RT: {mean_correct_rt_ms:.0f} ms
+      Accuracy: {accuracy_text}
+      Mean correct RT: {rt_text}
       Timeouts: {timeout_count}
 
-      Press SPACE to continue.
+      Press SPACE for the next set.
     font: Arial
     color: white
     height: 28
@@ -150,9 +150,9 @@ stimuli:
     type: text
     text: |
       Task complete
-      Trials: {n_trials}
-      Accuracy: {accuracy:.1%}
-      Mean correct RT: {mean_correct_rt_ms:.0f} ms
+      Scored trials: {n_trials}
+      Accuracy: {accuracy_text}
+      Mean correct RT: {rt_text}
       Timeouts: {timeout_count}
 
       Press SPACE to exit.
@@ -175,7 +175,13 @@ triggers:
     response_timeout: 45
     practice_feedback_onset: 50
     block_break_onset: 55
-
+  driver:
+    type: mock
+    print_codes: true
+  timing:
+    post_delay_ms: 1
+  policy:
+    strict: false
 qa:
   output_dir: outputs/qa
   enable_scaling: true
@@ -185,26 +191,19 @@ qa:
   max_wait_s: 15.0
   acceptance_criteria:
     required_columns:
-      - trial_id
-      - condition
-      - practice
-      - baseline_id
-      - angle_deg
-      - trial_type
-      - correct_key
-      - response_key
-      - response_correct
-      - timed_out
+    - trial_id
+    - condition
+    - practice
+    - baseline_id
+    - angle_deg
+    - trial_type
+    - correct_key
+    - response_key
+    - response_correct
+    - timed_out
     expected_trial_count: 20
-    allowed_keys: [space, b, n]
+    allowed_keys:
+    - space
+    - b
+    - n
     triggers_required: true
-
-  driver:
-    type: mock
-    print_codes: true
-
-  timing:
-    post_delay_ms: 1
-
-  policy:
-    strict: false

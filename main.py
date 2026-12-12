@@ -1,10 +1,12 @@
 from contextlib import nullcontext
 from pathlib import Path
+from functools import partial
 
 import pandas as pd
 from psychopy import core
 
 from psyflow import (
+    BlockUnit,
     StimBank,
     StimUnit,
     SubInfo,
@@ -30,25 +32,18 @@ DEFAULT_CONFIG_BY_MODE = {
 }
 
 
-def _prepare_voice_assets(stim_bank: StimBank, settings: TaskSettings) -> StimBank:
-    voice_name = str(getattr(settings, "voice_name", "en-US-AriaNeural"))
-    if bool(getattr(settings, "voice_enabled", True)):
-        stim_bank = stim_bank.convert_to_voice("instruction_text", voice=voice_name)
-
-        trial_bank = dict(getattr(settings, "trial_bank", {}) or {})
-        for condition_label, spec in trial_bank.items():
-            sentence_text = str(dict(spec).get("sentence_text", "")).strip()
-            if not sentence_text:
-                continue
-            stim_bank.add_voice(str(condition_label), sentence_text, voice=voice_name)
-
-    return stim_bank
+def _display_summary(summary):
+    rt = summary["mean_correct_rt_ms"]
+    return dict(accuracy_text=f"{summary['accuracy']:.1%}",
+                rt_text=f"{rt:.0f} ms" if rt is not None else "—")
 
 
 def run(options: TaskRunOptions):
     """Run task in human/qa/sim mode with one auditable runtime flow."""
     task_root = Path(__file__).resolve().parent
     cfg = load_config(str(options.config_path))
+    if options.mode == "human" and ("qa" in cfg["raw"] or "sim" in cfg["raw"]):
+        raise ValueError("Human runs cannot use diagnostic configs")
     if "stimulus_image" in cfg.get("stim_config", {}):
         cfg["stim_config"]["stimulus_image"]["image"] = str(task_root / "assets" / "stimuli" / "1_0.jpg")
 
@@ -90,7 +85,7 @@ def run(options: TaskRunOptions):
         win, kb = initialize_exp(settings)
 
         stim_bank = StimBank(win, cfg["stim_config"])
-        stim_bank = _prepare_voice_assets(stim_bank, settings)
+        settings.run_mode = options.mode
         stim_bank = stim_bank.preload_all()
 
         settings.save_to_json()
@@ -116,26 +111,19 @@ def run(options: TaskRunOptions):
             block_idx = int(block["block_idx"])
 
             if block_kind == "scored" and options.mode not in ("qa", "sim"):
-                count_down(win, 3, color="black")
+                count_down(win, 3, color="white")
 
             if block_kind == "scored":
                 trigger_runtime.send(settings.triggers.get("block_onset"))
 
-            block_trials = []
-            for label in list(block["trials"]):
-                trial_spec = trial_bank[str(label)]
-                trial_data = run_trial(
-                    win=win,
-                    kb=kb,
-                    settings=settings,
-                    condition=trial_spec,
-                    stim_bank=stim_bank,
-                    trigger_runtime=trigger_runtime,
-                    block_id=block_id,
-                    block_idx=block_idx,
-                )
-                block_trials.append(trial_data)
-                all_data.append(trial_data)
+            labels = list(block["trials"])
+            unit = BlockUnit(block_id=block_id, block_idx=block_idx, settings=settings,
+                             window=win, keyboard=kb, seed=int(settings.overall_seed)+block_idx)
+            unit.generate_conditions(n_trials=len(labels), condition_labels=labels, order="sequential",
+                                     seed=int(settings.overall_seed)+block_idx)
+            unit.run_trial(partial(run_trial, stim_bank=stim_bank, trigger_runtime=trigger_runtime,
+                                   block_id=block_id, block_idx=block_idx)).to_dict(all_data)
+            block_trials = unit.get_all_data()
 
             if block_kind == "practice":
                 StimUnit("practice_break", win, kb, runtime=trigger_runtime).add_stim(
@@ -146,14 +134,15 @@ def run(options: TaskRunOptions):
             trigger_runtime.send(settings.triggers.get("block_end"))
             block_summary = summarize_trials(block_trials)
             scored_index = scored_blocks.index(block) + 1
+            if scored_index == len(scored_blocks):
+                continue
             trigger_runtime.send(settings.triggers.get("block_break_onset"))
             StimUnit("block", win, kb, runtime=trigger_runtime).add_stim(
                 stim_bank.get_and_format(
                     "block_break",
                     block_num=scored_index,
                     total_blocks=len(scored_blocks),
-                    accuracy=float(block_summary["accuracy"]),
-                    mean_correct_rt_ms=float(block_summary["mean_correct_rt_ms"]),
+                    **_display_summary(block_summary),
                     timeout_count=int(block_summary["timeout_count"]),
                 )
             ).wait_and_continue()
@@ -164,8 +153,7 @@ def run(options: TaskRunOptions):
             stim_bank.get_and_format(
                 "good_bye",
                 n_trials=int(total_summary["n_trials"]),
-                accuracy=float(total_summary["accuracy"]),
-                mean_correct_rt_ms=float(total_summary["mean_correct_rt_ms"]),
+                **_display_summary(total_summary),
                 timeout_count=int(total_summary["timeout_count"]),
             )
         ).wait_and_continue(terminate=True)

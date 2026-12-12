@@ -2,6 +2,13 @@
 
 All notable development changes for `T000050-mental-rotation-task` are documented here.
 
+## Unreleased (2026-12-12)
+
+- Shuffle complete blocks after constructing balanced image cells so a paired answer does not always follow its counterpart.
+- Run the resulting labels through BlockUnit and record session identity and the shuffle seed.
+- Exclude practice from final scores, keep timeouts in accuracy and report missing correct RT explicitly.
+- Add schedule, image, response mapping and summary tests for all four profiles.
+
 ## [v0.1.0-dev] - 2026-07-11
 
 ### Added

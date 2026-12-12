@@ -19,7 +19,7 @@ All unresolved markers must be removed before publish.
 | `same_150` | response_window | `stimulus_image` | Same-object pair at 150 degrees angular disparity | `W1999320264`; `W4248194214` | Mental rotation manipulates angular disparity and same/different status. | `licensed_external_asset` | `assets/stimuli/*_150.jpg` | Correct key is `b`. |
 | `different_150` | response_window | `stimulus_image` | Different mirror-image pair at 150 degrees angular disparity | `W1999320264`; `W4248194214` | Mental rotation manipulates angular disparity and same/different status. | `licensed_external_asset` | `assets/stimuli/*_150_R.jpg` | Correct key is `n`. |
 | practice transition | practice_break | `practice_break` | Text screen marking the transition from practice to scored blocks | `W1999320264` | Practice precedes scored trials. | `psychopy_builtin` | `config/*.yaml` | Waits for `SPACE`. |
-| scored block summary | block_break | `block_break` | Block accuracy, mean correct RT, and timeout count | `W1999320264` | Block-level pacing and progress feedback. | `psychopy_builtin` | `config/*.yaml` | Shown after scored blocks. |
+| scored block summary | block_break | `block_break` | Block accuracy, mean correct RT, and timeout count | `W1999320264` | Block-level pacing and progress feedback. | `psychopy_builtin` | `config/*.yaml` | Shown only between scored blocks. |
 | final summary | good_bye | `good_bye` | Final trial count, accuracy, mean correct RT, and timeout count | `W1999320264` | End-of-task summary screen. | `psychopy_builtin` | `config/*.yaml` | Waits for `SPACE` before exit. |
 
 Accepted implementation modes:

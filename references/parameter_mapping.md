@@ -17,7 +17,7 @@
 | `response_keys` | `task.response_keys` | `[b, n]` | `W1999320264` | Same/different keyboard decision. | `inferred` | `b` = Same, `n` = Different. |
 | `same_key` | `task.same_key` | `b` | `W1999320264` | Same/different keyboard decision. | `inferred` | Used for response scoring and triggers. |
 | `different_key` | `task.different_key` | `n` | `W1999320264` | Same/different keyboard decision. | `inferred` | Used for response scoring and triggers. |
-| `overall_seed` | `task.overall_seed` | `2026` | `W1999320264` | Deterministic block construction is required for audit/replay. | `implementation` | Controls baseline order within angle strata. |
+| `overall_seed` | `task.overall_seed` | `2026` | `W1999320264` | Deterministic block construction is required for audit/replay. | `implementation` | Add the block index and shuffle all item labels within that block. |
 | `blank_duration` | `timing.blank_duration` | `0.25` s | `W1999320264` | Brief pre-stimulus interval before object-pair display. | `inferred` | Matches task logic audit and task-flow figure. |
 | `response_deadline` | `timing.response_deadline` | `7.5` s | `W1999320264` | Validation procedure used a 7500 ms deadline. | `derived` | Timeout records no response. |
 | `practice_feedback_duration` | `timing.practice_feedback_duration` | `0.8` s | `W1999320264` | Practice feedback is provided before scored trials. | `inferred` | Scored trials have no trial-level feedback. |
